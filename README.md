@@ -16,7 +16,7 @@ By following this tutorial, you will gain hands-on experience with:
 - Implementing Amazon Cognito user pools with Google federated identity integration
 - Managing shared drives in Google Drive with proper user and service account permissions
 - Securely storing Google service account credentials using AWS Secrets Manager
-- Working with OpenAPI schemas for both API Gateway and Amazon Quick Suite acions using OpenAPI custom connector
+- Working with OpenAPI schemas for both API Gateway and Amazon Quick Suite actions using OpenAPI custom connector
 - Implementing multi-layer security with role-based access control and permission validation
 - Managing AWS IAM Identity Center users and groups for enterprise authentication
 
@@ -38,7 +38,7 @@ The following is a summary of the functionality of the architecture:
 ## Prerequisites
 
 * [Create an AWS account](https://portal.aws.amazon.com/gp/aws/developer/registration/index.html) if you do not already have one.
-* The Amazon Quick suite administrator must have permissions to make the necessary AWS service calls and manage AWS resources mentioned in this post. 
+* The Amazon Quick Suite administrator must have permissions to make the necessary AWS service calls and manage AWS resources mentioned in this post. 
 * You must enable [AWS IAM Identity Center](https://docs.aws.amazon.com/singlesignon/latest/userguide/get-set-up-for-idc.html).
 * Amazon Quick Suite Enterprise subscription. This is required to configure and setup actions. For pricing information, visit the [Amazon Quick Suite pricing page](https://aws.amazon.com/quicksuite/pricing/), where Enterprise subscription starts at $40 per user per month.
 * **Python 3.8 or higher** installed on your local machine for Lambda function development. Download from [python.org](https://www.python.org/downloads/) or install via package manager:
