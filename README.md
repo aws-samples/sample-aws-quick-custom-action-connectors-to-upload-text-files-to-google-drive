@@ -38,7 +38,7 @@ The following is a summary of the functionality of the architecture:
 ## Prerequisites
 
 * [Create an AWS account](https://portal.aws.amazon.com/gp/aws/developer/registration/index.html) if you do not already have one.
-* The Amazon Quick Suite administrator must have permissions to make the necessary AWS service calls and manage AWS resources mentioned in this post. 
+* The administrator user must have permissions to make the necessary AWS service calls and manage AWS resources mentioned in this post. 
 * You must enable [AWS IAM Identity Center](https://docs.aws.amazon.com/singlesignon/latest/userguide/get-set-up-for-idc.html).
 * Amazon Quick Suite Enterprise subscription. This is required to configure and setup actions. For pricing information, visit the [Amazon Quick Suite pricing page](https://aws.amazon.com/quicksuite/pricing/), where Enterprise subscription starts at $40 per user per month.
 * **Python 3.8 or higher** installed on your local machine for Lambda function development. Download from [python.org](https://www.python.org/downloads/) or install via package manager:
