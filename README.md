@@ -1,14 +1,14 @@
 # Building a Secure File Upload Solution: AWS Quick  custom action connectors to upload text files to Google Drive using OpenAPI specifications
 
-This solution addresses common challenges organizations face when managing file operations across cloud storage systems, such as maintaining security compliance, managing user permissions, and reducing the technical barriers for users. By leveraging the natural language understanding capabilities and custom connectors available in Amazon Quick Suite, organizations can transform Google Drive operations into simple, conversation-based interactions while supporting proper authentication and access controls. The solution demonstrates the power of combining agentic AI capabilities of Amazon Quick Suite with enterprise storage systems to create a more efficient and user-friendly file management experience. 
+This solution addresses common challenges organizations face when managing file operations across cloud storage systems, such as maintaining security compliance, managing user permissions, and reducing the technical barriers for users. By leveraging the natural language understanding capabilities and custom connectors available in AWS Quick, organizations can transform Google Drive operations into simple, conversation-based interactions while supporting proper authentication and access controls. The solution demonstrates the power of combining agentic AI capabilities of AWS Quick  with enterprise storage systems to create a more efficient and user-friendly file management experience. 
 
-This solution demonstrates how Amazon Quick Suite OpenAPI custom connector can be used to upload a text file to shared drive in Google Drive.
+This solution demonstrates how AWS Quick OpenAPI custom connector can be used to upload a text file to shared drive in Google Drive.
 
 ## What You Will Learn
 
 By following this tutorial, you will gain hands-on experience with:
 
-- Creating an OpenAPI custom connector in Amazon Quick Suite
+- Creating an OpenAPI custom connector in AWS Quick
 - Setting up a Google Drive data source with customized configuration and domain-wide delegation
 - Configuring Google Workspace service accounts with appropriate API scopes and authentication
 - Building AWS Lambda functions for file upload processing with permission validation
@@ -16,7 +16,7 @@ By following this tutorial, you will gain hands-on experience with:
 - Implementing Amazon Cognito user pools with Google federated identity integration
 - Managing shared drives in Google Drive with proper user and service account permissions
 - Securely storing Google service account credentials using AWS Secrets Manager
-- Working with OpenAPI schemas for both API Gateway and Amazon Quick Suite actions using OpenAPI custom connector
+- Working with OpenAPI schemas for both API Gateway and AWS Quick actions using OpenAPI custom connector
 - Implementing multi-layer security with role-based access control and permission validation
 - Managing AWS IAM Identity Center users and groups for enterprise authentication
 
@@ -26,9 +26,9 @@ By following this tutorial, you will gain hands-on experience with:
 
 The following is a summary of the functionality of the architecture:
 
-* The UI for the chatbot is built using a Amazon Quick Suite.
+* The UI for the chatbot is built using a AWS Quick.
 * The user authentication and authorization are handled by AWS IAM Identity Center.
-* Relevant actions are identified based on natural language queries from the users using actions defined using Amazon Quick Suite custom connectors. Amazon Quick Suite uses the configured third-party OpenAPI specifications to dynamically determine which API operations to perform to fulfill an end user request. Additionally, the API calls are authorized using Cognito authorizer which uses Google federated identity for authorization
+* Relevant actions are identified based on natural language queries from the users using actions defined using AWS Quick custom connectors. Amazon Quick Suite uses the configured third-party OpenAPI specifications to dynamically determine which API operations to perform to fulfill an end user request. Additionally, the API calls are authorized using Cognito authorizer which uses Google federated identity for authorization
 * The APIs are implemented using Amazon API Gateway and AWS Lambda functions.
 * The Lambda Function has the logic to check if the authorized user has the necessary permissions to upload a file to the folder mentioned in the query and calls the Google service by leveraging the service account credentials stored in AWS Secrets Manager to upload the file to Google Drive.
 
