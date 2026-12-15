@@ -1,4 +1,4 @@
-# Building a Secure File Upload Solution: Amazon Quick Suite custom action connectors to upload text files to Google Drive using OpenAPI specifications
+# Building a Secure File Upload Solution: AWS Quick  custom action connectors to upload text files to Google Drive using OpenAPI specifications
 
 This solution addresses common challenges organizations face when managing file operations across cloud storage systems, such as maintaining security compliance, managing user permissions, and reducing the technical barriers for users. By leveraging the natural language understanding capabilities and custom connectors available in Amazon Quick Suite, organizations can transform Google Drive operations into simple, conversation-based interactions while supporting proper authentication and access controls. The solution demonstrates the power of combining agentic AI capabilities of Amazon Quick Suite with enterprise storage systems to create a more efficient and user-friendly file management experience. 
 
